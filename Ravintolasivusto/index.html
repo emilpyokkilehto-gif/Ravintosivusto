@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MakuOpas - Ravintolat & Reseptit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🍴 MakuOpas</h1>
+
+        <section>
+            <h2>Etsi ravintolaa</h2>
+            <p>Löydä parhaat maut kotikunnastasi.</p>
+            <input type="text" id="kuntaHaku" placeholder="Kirjoita kunta (esim. Tampere)">
+            <div id="ravintolaLista"></div>
+        </section>
+
+        <section>
+            <h2>Jaetut reseptit</h2>
+            <div style="background: #eee; padding: 20px; border-radius: 10px;">
+                <h3>Lisää uusi resepti</h3>
+                <input type="text" id="reseptiNimi" placeholder="Reseptin nimi">
+                <textarea id="reseptiOhje" placeholder="Ainesosat ja valmistusohje..."></textarea>
+                <button id="lisaaReseptiBtn">Julkaise resepti yhteisölle</button>
+            </div>
+            
+            <div id="reseptiLista"></div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
